@@ -14,8 +14,6 @@ Hi there 👋
 
 🔗 [My personal website](https://www.brianmwilcox.com/)
 
-🔗 [Keybase](https://keybase.io/brianwilcox)
-
 🌟 Experiments in open source knowledge
 
 Introducing the "Useful" series – a collection of MIT-licensed articles and curated resources designed to take you from beginner to expert. I'm exploring the potential of crowdsourcing knowledge through this series.
